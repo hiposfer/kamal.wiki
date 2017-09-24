@@ -3,7 +3,7 @@
 Here we keep information that people keep on Wikis.
 
 ## Obtaining OSM Raw Data
-At _n7a235_ we are big fans of Open Street Maps. We rely heavily on OSM raw data to provide routing. Here I will describe the steps that we take at the moment to update our OSM files.
+At _hiposfer_ we are big fans of Open Street Maps. We rely heavily on OSM raw data to provide routing. Here I will describe the steps that we take at the moment to update our OSM files.
 
 There are many ways to get your hands on OSM data: 
 
