@@ -1,4 +1,4 @@
-# Welcome to the service.routing wiki!
+# Welcome to the Kamal wiki!
 
 Here we keep information that people keep on Wikis.
 
