@@ -5,7 +5,7 @@ Here we keep information that people keep on Wikis.
 ## Graph representation
 In order to provide routing, it is necessary to create a digital representation of the real world. In our case, the "real world" means the road network used to provide routing. Generally, road networks are represented by graphs but how this graph is implemented, its very language specific.
 
-`kamal` uses an adjacency list as `graph` representation mechanism. The graph is represented by a Map of `OSM-node-id` to `Node`, where Node represents metadata associated with that ID. Each `Node` in turn can produce two sequences, `predecessors` and `successors` links. Links can be *uni-directional* or *bi-directional* (i.e. arcs/uni-directional or edges/bi-directional).
+`kamal` uses an [adjacency list](https://www.wikiwand.com/en/Adjacency_list) as `graph` representation mechanism. The graph is represented by a Map of `OSM-node-id` to `Node`, where Node represents metadata associated with that ID. Each `Node` in turn can produce two sequences, `predecessors` and `successors` links. Links can be *uni-directional* or *bi-directional* (i.e. arcs/uni-directional or edges/bi-directional).
 
 There are functions to distinguish between `arcs` and `edges`. Furthermore `edges` are represented as `reversible` links. Thus, calling `predecessors` and `successors` might create `mirror` links as needed. Storing the links like this saves a lot of memory since we only need 1 object to represent a bidirectional connection. Furthermore, both directed and undirected links can coexist without conflicts.
 
