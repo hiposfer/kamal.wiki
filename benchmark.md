@@ -1,4 +1,4 @@
-As we mentioned in the [Routing Overview](https://github.com/hiposfer/kamal/wiki/Routing-Overview) there are several steps required in order to provide routing information. Routing can be a very complex process, thus the performance of each step is as important as the result.
+There are several steps required in order to provide routing information. Routing can be a very complex process, thus the performance of each step is as important as the result.
 
 For your convenience `kamal` provides a [benchmark](https://github.com/hiposfer/kamal/blob/master/resources/benchmark.txt) of the algorithms heavily used in routing. Those are:
 - find nearest neighbor based on [latitude longitude] information
